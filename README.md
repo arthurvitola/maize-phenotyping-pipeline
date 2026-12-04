@@ -52,13 +52,19 @@ If you want to test the pipeline right away, you can use the sample dataset of m
 
 ## Running the Pipeline
 
-1. Place your maize ear images inside a folder named ./reduced-dataset (or modify the path in main.py).
+1. Clone the repository:
+```Bash
+git clone [https://github.com/SEU-USUARIO/maize-phenotyping-pipeline.git](https://github.com/SEU-USUARIO/maize-phenotyping-pipeline.git)
+cd maize-phenotyping-pipeline
+```
 
-2. Run the script:
+2. Place your maize ear images inside a folder named ./reduced-dataset (or modify the path in main.py).
+
+3. Run the script:
 ```Bash
 python main.py
 ```
-3. The script will process the images, generate visual diagnostic debugging plots in ./output/, and export a summary spreadsheet named maize_phenotyping_results.csv.
+4. The script will process the images, generate visual diagnostic debugging plots in ./output/, and export a summary spreadsheet named maize_phenotyping_results.csv.
 
 ## Reference & Methodology
 
