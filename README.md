@@ -28,6 +28,7 @@ This project is a Python adaptation and reimplementation of the digital imaging 
 ## Project Structure
 
 ```text
+maize-phenotyping-pipeline
 ├── main.py                     # Entry point for batch processing
 ├── processor.py                # Core image processing and regression pipeline
 ├── requirements.txt            # Project dependencies
