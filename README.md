@@ -54,7 +54,7 @@ If you want to test the pipeline right away, you can use the sample dataset of m
 
 1. Clone the repository:
 ```Bash
-git clone [https://github.com/SEU-USUARIO/maize-phenotyping-pipeline.git](https://github.com/SEU-USUARIO/maize-phenotyping-pipeline.git)
+git clone https://github.com/arthurvitola/maize-phenotyping-pipeline.git
 cd maize-phenotyping-pipeline
 ```
 
